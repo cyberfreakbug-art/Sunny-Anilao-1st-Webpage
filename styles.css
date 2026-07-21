@@ -1,0 +1,307 @@
+body{
+    margin: 0;
+    background-image: url(https://i.pinimg.com/vwebp/1200x/9c/ef/06/9cef063d606997c62a7cffbdf1bf8d73.webp);
+    background-size: cover;
+    background-position: center;
+    background-attachment:fixed;
+}
+
+h1{
+    text-shadow: 5px 5px 0px grey;
+    
+}
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* BODY */
+body{
+    background:#000;
+    color:#fff;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* GRANDPARENT CONTAINER */
+.container{
+    width:1024px;
+    margin:20px auto;
+    background-image: url(https://i.pinimg.com/vwebp/736x/73/c7/39/73c739a5d88f6cbbeebe993dbf54055f.webp);
+    border:8px solid #fff;
+}
+
+/* HEADER */
+.header{
+    width:100%;
+    height:110px;
+    overflow:hidden;
+    border-bottom:6px solid #fff;
+}
+
+/* LOGO */
+.logo{
+    float:left;
+    width:180px;
+    height:110px;
+    padding:15px;
+}
+
+.logo img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    
+}
+
+/* MENU */
+.menu{
+    float:right;
+    padding-top:42px;
+    padding-right:25px;
+}
+
+.menu a{
+    color:#fff;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:bold;
+    letter-spacing:3px;
+    font-size:18px;
+}
+
+.menu a:hover{
+    background:#fff;
+    color:#000;
+    padding:5px 10px;
+}
+
+/* BANNER */
+.banner{
+    width:100%;
+    overflow:hidden;
+    border-bottom:6px solid #fff;
+}
+
+.banner-left{
+    background-color: transparent;
+    float:left;
+    width:62%;
+    padding:35px;
+}
+
+.banner-right{
+    float:right;
+    width:38%;
+    padding:30px;
+    box-shadow: 5px 5px 0px #000 inset;
+}
+
+.banner-right img{
+    width:100%;
+    border:2px solid #fff;
+    filter:grayscale(100%) contrast(180%);
+}
+
+.banner h1{
+    font-size:96px;
+    line-height:88px;
+    letter-spacing:6px;
+    text-transform:uppercase;
+}
+
+.banner h2{
+    margin-top:22px;
+    font-size:28px;
+    letter-spacing:3px;
+    border-top:4px solid #fff;
+    border-bottom:4px solid #fff;
+    padding:12px 0;
+}
+
+.banner p{
+    margin-top:18px;
+    letter-spacing:5px;
+    font-size:16px;
+}
+
+/* CONTENT */
+.content{
+    background-image: url(https://i.pinimg.com/vwebp/736x/73/c7/39/73c739a5d88f6cbbeebe993dbf54055f.webp);
+    width:100%;
+    overflow:hidden;
+}
+
+/* LEFT COLUMN */
+.content-left{
+    float:left;
+    width:66%;
+    padding:20px;
+}
+
+/* RIGHT COLUMN */
+.content-right{
+    float:right;
+    width:34%;
+    padding:20px;
+}
+
+
+.box{
+    border:4px solid #fff;
+    padding:18px;
+    margin-bottom:18px;
+    background:#050505;
+    box-shadow:0 0 0 2px #000 inset;
+}
+
+.box h3{
+    display:inline-block;
+    border-bottom:4px solid #fff;
+    padding-bottom:6px;
+    margin-bottom:14px;
+    font-size:28px;
+    letter-spacing:3px;
+}
+
+.box p,
+.box li{
+    line-height:1.7;
+    font-size:16px;
+}
+
+.box ul{
+    margin-left:22px;
+    margin-top:8px;
+}
+
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:10px;
+}
+
+th, td{
+    border:2px solid #fff;
+    padding:10px;
+    text-align:left;
+}
+
+th{
+    background:#fff;
+    color:#000;
+    text-transform:uppercase;
+}
+
+
+video{
+    width:100%;
+    border:3px solid #fff;
+    background:#000;
+}
+
+
+textarea{
+    width:100%;
+    height:140px;
+    background:#000;
+    color:#fff;
+    border:3px solid #fff;
+    padding:12px;
+    margin-bottom:12px;
+    resize:vertical;
+}
+
+button{
+    background:#000;
+    color:#fff;
+    border:3px solid #fff;
+    padding:10px 18px;
+    font-weight:bold;
+    letter-spacing:2px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#fff;
+    color:#000;
+}
+
+/* GALLERY */
+.gallery{
+    overflow:hidden;
+    margin-top:10px;
+}
+
+.gallery img{
+    float:left;
+    width:48%;
+    margin:1%;
+    border:4px solid #fff;
+    
+    transition:0.25s;
+}
+
+.gallery img:hover{
+    transform:scale(1.03) rotate(-1deg);
+    border-color:#bbb;
+}
+
+/* FOOTER */
+.footer{
+    width:100%;
+    overflow:hidden;
+    border-top:6px solid #fff;
+    padding:22px;
+    text-transform:uppercase;
+    letter-spacing:3px;
+    font-weight:bold;
+}
+
+.secondary-menu{
+    float:left;
+}
+
+.social-media{
+    float:right;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width:1050px){
+
+    .container{
+        width:95%;
+    }
+
+    .banner-left,
+    .banner-right,
+    .content-left,
+    .content-right{
+        float:none;
+        width:100%;
+    }
+
+    .menu{
+        float:none;
+        text-align:center;
+        padding:10px 0 20px;
+    }
+
+    .banner h1{
+        font-size:64px;
+        line-height:60px;
+    }
+
+    .footer{
+        text-align:center;
+    }
+
+    .secondary-menu,
+    .social-media{
+        float:none;
+        margin:6px 0;
+    }
+}
